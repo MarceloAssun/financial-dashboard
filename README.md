@@ -2,7 +2,7 @@
 
 Pipeline de Engenharia de Dados e Business Intelligence que transforma a amostra financeira da Microsoft em um Data Warehouse PostgreSQL e em um dashboard interativo no Power BI.
 
-O projeto demonstra um fluxo completo de portfólio: ingestão de Excel, camadas RAW e STAGING, qualidade de dados com Python/Pandas, modelagem estrela em SQL, consultas analíticas e visualização com Power BI e DAX.
+O projeto demonstra um fluxo de ingestão de Excel, camadas RAW e STAGING, qualidade de dados com Python/Pandas, modelagem estrela em SQL, consultas analíticas e visualização com Power BI e DAX.
 
 ## Objetivo
 
