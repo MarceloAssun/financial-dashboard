@@ -1,0 +1,46 @@
+# Credenciais e configuracoes locais
+.env
+.env.*
+!.env.example
+
+# Ambientes virtuais Python
+.venv/
+venv/
+env/
+**/.venv/
+**/venv/
+
+# Cache, cobertura e artefatos Python
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Logs e temporarios
+*.log
+logs/
+*.tmp
+*.temp
+
+# Editores e sistema operacional
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Arquivos temporarios do Office e Power BI
+~$*.xlsx
+~$*.pbix
+*.pbix.tmp
+*.pbit.tmp
+*.pbix.lock
+
